@@ -21,9 +21,9 @@
   <a href="https://www.cloudskillsboost.google/public_profiles/64639017-b1e6-4d0f-b76b-5492c32a7105"><img src="https://img.shields.io/badge/Google_Cloud_Skills-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Skills Boost"/></a>
 </p>
 
----
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/divider.svg" width="100%" alt=""/>
 
-## 👋 About me
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/h-about-en.svg" width="100%" alt="About me"/>
 
 I'm a **full stack developer** who came from **industrial automation**. That mix is what sets me apart: I understand the **PLC and HMI** on the machine just as well as the **backend, the database and the screen** where a manager follows production.
 
@@ -32,6 +32,8 @@ I'm a **full stack developer** who came from **industrial automation**. That mix
 - ☁️ I ship to production with **Docker**, **Traefik**, **CI/CD** and **AWS** infrastructure written in **Terraform**.
 - 🧩 I deliver systems **end to end**: architecture, API, database, web, mobile app, deployment and monitoring.
 - 🎓 Systems Analysis & Development degree, plus technical diplomas in **Mechatronics** and Web Development, all from **SENAI** (Brazil).
+
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/terminal-en.svg" width="100%" alt="Terminal"/>
 
 <details>
   <summary><b>⚡ A bit more about me</b></summary>
@@ -43,23 +45,14 @@ I'm a **full stack developer** who came from **industrial automation**. That mix
   - 🇧🇷 Based in Brazil · Portuguese (native) · English
 </details>
 
----
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/divider.svg" width="100%" alt=""/>
 
-## 🏗️ What I build
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/h-build-en.svg" width="100%" alt="What I build"/>
 
 ### 🏭 Industrial monitoring platform (IIoT / web SCADA)
 A **multi-tenant** system that talks directly to PLCs, stores time-series data and shows production **live** in the browser and on mobile.
 
-```text
- PLCs / HMIs ──Modbus TCP/RTU · OPC-UA · MQTT (TLS)──▶ Edge gateway (Node-RED)
-                                                            │
-                                                            ▼
-                     Mosquitto ──▶ Django + DRF ◀──▶ Celery + Redis (polling & scheduled jobs)
-                                       │   ╲
-                                       │    ╲── Channels / WebSocket ──▶ React (web) · Flutter (app)
-                                       ▼
-                         PostgreSQL 17 + TimescaleDB (time series)
-```
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/arch-en.svg" width="100%" alt="Architecture"/>
 
 - **Data acquisition & control:** periodic polling and **writing commands** back to PLCs (coils and registers), with permissions, confirmation for critical commands and an audit log.
 - **Real time:** Django Channels + Daphne (ASGI) streaming machine state over WebSocket.
@@ -83,24 +76,15 @@ Parts organized by machine and category, with photos and suppliers. Each machine
 - 📥 **Document automation:** PDF parsing for import control.
 - ⚙️ **Monitoring microservices** in **FastAPI**, with the frontend served by Nginx.
 
----
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/divider.svg" width="100%" alt=""/>
 
-## 🧠 How I build
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/h-how-en.svg" width="100%" alt="How I build"/>
 
-| | |
-|---|---|
-| ⚡ **Real time** | WebSocket (Django Channels/ASGI), MQTT and async jobs with Celery |
-| 🏢 **Multi-tenant** | Per-company data isolation in middleware, role-based permissions and auditing |
-| 📈 **Time series** | TimescaleDB for high-volume history, aggregations and KPIs like OEE |
-| 🔌 **Hardware integration** | Modbus TCP/RTU, OPC-UA, MQTT over TLS and Node-RED edge gateways |
-| 🔐 **Security** | JWT, secrets out of the code, tokens in Keychain/Keystore, Bandit in CI |
-| ☁️ **Infrastructure as code** | Terraform on AWS (ECS Fargate, RDS, ElastiCache, CloudFront, WAF) with cost profiles |
-| 🚢 **Continuous delivery** | Docker, Traefik with automatic HTTPS, GitHub Actions and end-to-end tests |
-| 🎨 **Design first** | Screens designed in Figma before code, and features shipped complete |
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/cards-en.svg" width="100%" alt="How I build"/>
 
----
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/divider.svg" width="100%" alt=""/>
 
-## ☁️ Cloud — AWS & Google Cloud
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/h-cloud-en.svg" width="100%" alt="Cloud — AWS &amp; Google Cloud"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,gcp,terraform,docker,linux,githubactions&theme=dark" alt="AWS, GCP, Terraform, Docker, Linux, GitHub Actions"/>
@@ -157,9 +141,9 @@ I design, deploy and operate production workloads on **both** major clouds — f
 </tr>
 </table>
 
----
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Tech Stack
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/h-stack-en.svg" width="100%" alt="Tech Stack"/>
 
 **Backend**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -218,12 +202,12 @@ I design, deploy and operate production workloads on **both** major clouds — f
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/divider.svg" width="100%" alt=""/>
 
-## 📊 GitHub Stats
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/h-stats-en.svg" width="100%" alt="GitHub Stats"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielEliezer&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielEliezer&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielEliezer&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top Languages"/>
 </p>
 
@@ -231,9 +215,9 @@ I design, deploy and operate production workloads on **both** major clouds — f
   <img src="https://streak-stats.demolab.com?user=GabrielEliezer&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 </p>
 
----
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/divider.svg" width="100%" alt=""/>
 
-## 🤝 Let's talk
+<img src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/fx/h-talk-en.svg" width="100%" alt="Let's talk"/>
 
 Got a machine that needs to become data, a process still running on spreadsheets, or a system idea? Let's build it. Reach me on **[LinkedIn](https://www.linkedin.com/in/gabriel-eliezer-8aa729233/)**.
 
