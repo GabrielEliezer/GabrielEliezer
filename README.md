@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00c2a8&height=190&section=header&text=Gabriel%20Eliezer&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20that%20talks%20to%20the%20factory%20floor&descAlignY=58&descSize=17&animation=fadeIn" alt="Gabriel Eliezer"/>
+  <img width="100%" src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/banner-en.svg" alt="Gabriel Eliezer"/>
 </p>
 
 <p align="center">
@@ -246,5 +246,5 @@ Got a machine that needs to become data, a process still running on spreadsheets
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2a8,50:1f6feb,100:0d1117&height=110&section=footer" alt="footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:6d28d9,100:05050d&height=110&section=footer" alt="footer"/>
 </p>
