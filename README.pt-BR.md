@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00c2a8&height=190&section=header&text=Gabriel%20Eliezer&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20que%20conversa%20com%20o%20ch%C3%A3o%20de%20f%C3%A1brica&descAlignY=58&descSize=17&animation=fadeIn" alt="Gabriel Eliezer"/>
+  <img width="100%" src="https://raw.githubusercontent.com/GabrielEliezer/GabrielEliezer/main/assets/banner-pt.svg" alt="Gabriel Eliezer"/>
 </p>
 
 <p align="center">
@@ -245,5 +245,5 @@ Tem uma máquina que precisa virar dado, um processo que ainda roda em planilha 
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2a8,50:1f6feb,100:0d1117&height=110&section=footer" alt="footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:6d28d9,100:05050d&height=110&section=footer" alt="footer"/>
 </p>
