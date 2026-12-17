@@ -16,7 +16,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriel-eliezer-8aa729233/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.youtube.com/@Eliezer_TechLab/videos"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.credly.com/users/gabriel-eliezer"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
   <a href="https://www.cloudskillsboost.google/public_profiles/64639017-b1e6-4d0f-b76b-5492c32a7105"><img src="https://img.shields.io/badge/Google_Cloud_Skills-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Skills Boost"/></a>
 </p>
@@ -40,7 +39,6 @@ Sou desenvolvedor **full stack** e venho da **automação industrial**. Essa mis
   <br>
 
   - 🔩 Já trabalhei com a comercialização de **CLPs e IHMs** importados, então conheço o hardware por dentro, não só a API.
-  - 🎥 Compartilho o que aprendo sobre programação no canal **Eliezer TechLab**.
   - 🎨 Gosto de desenhar a tela no **Figma** antes de escrever o código e de deixar cada funcionalidade completa desde a primeira entrega.
 </details>
 
