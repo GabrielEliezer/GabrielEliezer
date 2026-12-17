@@ -16,7 +16,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriel-eliezer-8aa729233/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.youtube.com/@Eliezer_TechLab/videos"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.credly.com/users/gabriel-eliezer"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
   <a href="https://www.cloudskillsboost.google/public_profiles/64639017-b1e6-4d0f-b76b-5492c32a7105"><img src="https://img.shields.io/badge/Google_Cloud_Skills-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Skills Boost"/></a>
 </p>
@@ -40,7 +39,6 @@ I'm a **full stack developer** who came from **industrial automation**. That mix
   <br>
 
   - 🔩 I've worked selling imported **PLCs and HMIs**, so I know the hardware from the inside, not just the API.
-  - 🎥 I share what I learn about programming on my **Eliezer TechLab** YouTube channel.
   - 🎨 I like to design screens in **Figma** before writing code, and to ship every feature complete from day one.
   - 🇧🇷 Based in Brazil · Portuguese (native) · English
 </details>
